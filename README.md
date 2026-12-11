@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/claude-usage-statusline/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/claude-usage-statusline/mark-v3.svg" width="84" alt="claude-usage-statusline"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/claude-usage-statusline/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/claude-usage-statusline/mark-v3.svg" width="84" alt="claude-usage-statusline"></picture>
 
 # claude-usage-statusline
 
@@ -17,7 +17,7 @@
 
 [English](./README.en.md) · [安装](#安装) · [同类对比](#同类项目对比)
 
-<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/claude-usage-statusline/statusline.webp" width="900" alt="Claude Code 状态栏效果：订阅制、额度告急、按量付费、主题">
+<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/claude-usage-statusline/statusline.webp" width="900" alt="Claude Code 状态栏效果：订阅制、额度告急、按量付费、主题">
 
 `Claude Code` · `statusline` · `状态栏` · `用量监控` · `限额预警` · `rate limit` · `context window` · `token 用量` · `订阅制` · `按量付费` · `CLI` · `零依赖`
 

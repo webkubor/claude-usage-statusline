@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/claude-usage-statusline/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/claude-usage-statusline/mark-v3.svg" width="84" alt="claude-usage-statusline"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/claude-usage-statusline/mark-v3-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/claude-usage-statusline/mark-v3.svg" width="84" alt="claude-usage-statusline"></picture>
 
 # claude-usage-statusline
 
@@ -17,7 +17,7 @@
 
 [中文](./README.md) · [Install](#install) · [Alternatives](#how-it-compares)
 
-<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/claude-usage-statusline/statusline.webp" width="900" alt="Claude Code status line: subscription, limit running out, pay-as-you-go, themes">
+<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/claude-usage-statusline/statusline.webp" width="900" alt="Claude Code status line: subscription, limit running out, pay-as-you-go, themes">
 
 `Claude Code` · `statusline` · `usage monitor` · `rate limit` · `context window` · `token usage` · `subscription` · `pay-as-you-go` · `CLI` · `zero dependencies`
 
